@@ -13,7 +13,7 @@ console.log('Base URL:', process.env.BASE_URL);
   await page.getByPlaceholder('Password').fill(process.env.SAUCE_PASSWORD!);
   await page.locator('#login-button').click();
   
-  await expect(page.getByText('Swag Labs')).toBeVisible();
+  await expect(page.locator('[data-test="title"]')).toBeVisible();
 
 
     
