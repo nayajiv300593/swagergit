@@ -1,0 +1,17 @@
+{
+  "dependencies": {
+    "playwright": "^1.66.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "cross-env": "^10.1.0",
+    "dotenv": "^18.0.10",
+    "typescript": "^7.1.2"
+  },
+  "scripts": {
+
+    "test:staging" : "npx cross-env TEST_ENV=staging playwright test",
+    "test:qa" : "npx cross-env TEST_ENV=qa playwright test"
+  }
+}
