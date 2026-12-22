@@ -1,0 +1,22 @@
+import {test,expect} from '@playwright/test'
+
+test('Swag Labs Title is visible or not ',async({page})=>{
+
+    
+console.log('Base URL:', process.env.BASE_URL);
+  await page.goto('/');
+
+  console.log('USERNAME:', process.env.SAUCE_USERNAME);
+    console.log('USERNAME:', process.env.SAUCE_PASSWORD);
+  
+  await page.getByPlaceholder('Username').fill(process.env.SAUCE_USERNAME!);
+  await page.getByPlaceholder('Password').fill(process.env.SAUCE_PASSWORD!);
+  await page.locator('#login-button').click();
+  
+  await expect(page.getByText('Swag Labs')).toBeVisible();
+
+
+    
+
+
+});
