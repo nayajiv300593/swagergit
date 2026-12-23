@@ -7,7 +7,7 @@ console.log('Base URL:', process.env.BASE_URL);
   await page.goto('/');
 
   console.log('USERNAME:', process.env.SAUCE_USERNAME);
-    console.log('USERNAME:', process.env.SAUCE_PASSWORD);
+  console.log('USERNAME:', process.env.SAUCE_PASSWORD);
   
   await page.getByPlaceholder('Username').fill(process.env.SAUCE_USERNAME!);
   await page.getByPlaceholder('Password').fill(process.env.SAUCE_PASSWORD!);
@@ -17,3 +17,9 @@ console.log('Base URL:', process.env.BASE_URL);
 
 
 });
+
+test('visibility of login button',async({page})=>{
+  await page.goto('/');
+  await expect(page.locator('#login-button')).toBeVisible();
+
+})
