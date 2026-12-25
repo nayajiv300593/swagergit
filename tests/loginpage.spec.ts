@@ -29,5 +29,4 @@ test('visibility of username and password feild',async({page})=>{
   await page.goto('/');
   await expect(page.getByPlaceholder('Username')).toBeVisible();
   await expect(page.getByPlaceholder('Password')).toBeVisible();
-// finish
 });
