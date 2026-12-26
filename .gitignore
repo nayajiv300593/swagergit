@@ -9,3 +9,9 @@ node_modules/
 
 # Environment files
 .env/
+
+# Personal Copilot instructions
+.github/copilot-instructions.md
+
+# Local MCP configuration
+.mcp.json.github/copilot-instructions.md

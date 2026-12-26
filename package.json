@@ -3,6 +3,7 @@
     "playwright": "^1.66.1"
   },
   "devDependencies": {
+    "@playwright/mcp": "^0.0.88",
     "@playwright/test": "^1.66.1",
     "@types/node": "^26.6.12",
     "cross-env": "^10.1.0",
@@ -10,8 +11,7 @@
     "typescript": "^7.1.2"
   },
   "scripts": {
-
-    "test:staging" : "npx cross-env TEST_ENV=staging playwright test",
-    "test:qa" : "npx cross-env TEST_ENV=qa playwright test"
+    "test:staging": "npx cross-env TEST_ENV=staging playwright test",
+    "test:qa": "npx cross-env TEST_ENV=qa playwright test"
   }
 }

@@ -6,6 +6,19 @@ const environment=process.env.TEST_ENV || 'staging'
 dotenv.config({
   path:`.env/.env.${environment}`,
 });
+
+
+
+// Map environment variables
+if (environment === 'qa') {
+  process.env.BASE_URL = process.env.QA_BASE_URL;
+  process.env.SAUCE_USERNAME = process.env.SAUCE_QA_USERNAME;
+  process.env.SAUCE_PASSWORD = process.env.SAUCE_QA_PASSWORD;
+} else {
+  process.env.BASE_URL = process.env.STAGING_BASE_URL;
+  process.env.SAUCE_USERNAME = process.env.SAUCE_STAGING_USERNAME;
+  process.env.SAUCE_PASSWORD = process.env.SAUCE_STAGING_PASSWORD;
+}
 /**
  * Read environment variables from file.
  * https://github.com/motdotla/dotenv
